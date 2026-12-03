@@ -1,0 +1,7 @@
+Options -Indexes
+RedirectMatch 404 /\.git
+<IfModule mod_headers.c>
+  Header set Cross-Origin-Resource-Policy "cross-origin"
+  Header set Access-Control-Allow-Origin "*"
+  Header set Cache-Control "public, max-age=2592000"
+</IfModule>
